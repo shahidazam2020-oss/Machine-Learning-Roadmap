@@ -1,5 +1,16 @@
 <div align="center">
 
+  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/stargazers">
+    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Stars">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/forks">
+    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Forks">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/commits">
+    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?style=flat-square" alt="GitHub Last Commit">
+  </a>
+
+  ---
 # 🧠 MACHINE LEARNING
 # FROM FUNDAMENTALS TO ADVANCED
 
@@ -23,15 +34,7 @@
 [⚙️ Setup](#-getting-started) &nbsp; • &nbsp;
 [👨‍💻 Developer](#-about-the-developer)
 
-  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Forks">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?style=flat-square" alt="GitHub Last Commit">
-  </a>
+
 </p>
 </div>
 
