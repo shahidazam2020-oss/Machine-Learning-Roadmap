@@ -628,6 +628,7 @@ No explicit open-source license is currently specified for this repository.
 
 Please contact the repository owner regarding permissions before redistributing or reusing its contents.
 
+
 ---
 
 # 👨‍💻 ABOUT THE DEVELOPER
@@ -642,6 +643,8 @@ Please contact the repository owner regarding permissions before redistributing 
 Institute of Management Sciences, Peshawar, Pakistan
 
 Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Research.
+
+- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
 
 <br>
 
