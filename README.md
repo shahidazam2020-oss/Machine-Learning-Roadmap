@@ -672,20 +672,6 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural 
 </div>
 
 ---
-
-### 🧠 Learn • Code • Experiment • Innovate
-
-**Building Machine Learning Knowledge Through Practical Implementation.**
-
-<br>
-
-Developed with ❤️ by **Shahid Azam**
-
-[⬆ Back to Top](#-machine-learning)
-
-</div>
-
----
 # ⭐ If You Find This Project Useful
 
 If this project helps you understand machine learning for healthcare prediction, consider:
@@ -711,3 +697,14 @@ If this project helps you understand machine learning for healthcare prediction,
 <p align="center">
  <strong>Made with ❤️ by Shahid Azam</strong>
 </p>
+
+---
+### 🧠 Learn • Code • Experiment • Innovate
+
+**Building Machine Learning Knowledge Through Practical Implementation.**
+
+<br>
+
+Developed with ❤️ by **Shahid Azam**
+
+[⬆ Back to Top](#-machine-learning)
