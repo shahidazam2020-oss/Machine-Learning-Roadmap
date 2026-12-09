@@ -654,7 +654,7 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural 
 
 📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity •  🌐 IoT
 
-`Artificial Intelligence`
+`Artificial Intelligence` · `Machine Learning` 
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
