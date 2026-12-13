@@ -26,11 +26,6 @@
 </div>
 
 ---
-**Learn • Practice • Experiment • Build • Research**
-
-[Explore Repository](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap) • [View Research Project](https://github.com/shahidazam2020-oss/A-Comparative-Machine-Learning-Framework-for-Heart-Attack-Risk-Prediction-Using-Data-Preprocessing) • [Connect on LinkedIn](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
-
-</div>
 
 ---
 
