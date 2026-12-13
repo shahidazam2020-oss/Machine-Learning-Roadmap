@@ -4,10 +4,28 @@
 
 ### From Python Fundamentals to Advanced Machine Learning & Research
 
-<p>   <img src="[https://img.shields.io/badge/Machine%20Learning-Basic%20to%20Advanced-blueviolet?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Basic%20to%20Advanced-blueviolet?style=for-the-badge)" >   <img src="[https://img.shields.io/badge/Python-Development-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Development-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" >   <img src="[https://img.shields.io/badge/Artificial%20Intelligence-Research-orange?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-Research-orange?style=for-the-badge)" >   <img src="[https://img.shields.io/badge/Neural%20Networks-Deep%20Learning-red?style=for-the-badge](https://img.shields.io/badge/Neural%20Networks-Deep%20Learning-red?style=for-the-badge)" > </p>
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Basic%20to%20Advanced-blueviolet?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Python-Development-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Research-orange?style=for-the-badge" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Neural%20Networks-Deep%20Learning-red?style=for-the-badge" alt="Neural Networks" />
+</p>
 
-<p>   <img src="[https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social](https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social)" >   <img src="[https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social](https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social)" >   <img src="[https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?color=blue](https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?color=blue)" >   <img src="[https://img.shields.io/github/repo-size/shahidazam2020-oss/Machine-Learning-Roadmap](https://img.shields.io/github/repo-size/shahidazam2020-oss/Machine-Learning-Roadmap)" >   <img src="[https://komarev.com/ghpvc/?username=shahidazam2020-oss&label=Repository%20Views&color=brightgreen&style=flat](https://komarev.com/ghpvc/?username=shahidazam2020-oss\&label=Repository%20Views\&color=brightgreen\&style=flat)" > </p>
+<p>
+  <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?color=blue" alt="Last Commit" />
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Machine-Learning-Roadmap" alt="Repository Size" />
+  <img src="https://komarev.com/ghpvc/?username=shahidazam2020-oss&label=Repository%20Views&color=brightgreen&style=flat" alt="Profile Views" />
+</p>
 
+**Learn • Practice • Experiment • Build • Research**
+
+[Explore Repository](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap) • [View Research Project](https://github.com/shahidazam2020-oss/A-Comparative-Machine-Learning-Framework-for-Heart-Attack-Risk-Prediction-Using-Data-Preprocessing) • [Connect on LinkedIn](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
+
+</div>
+
+---
 **Learn • Practice • Experiment • Build • Research**
 
 [Explore Repository](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap) • [View Research Project](https://github.com/shahidazam2020-oss/A-Comparative-Machine-Learning-Framework-for-Heart-Attack-Risk-Prediction-Using-Data-Preprocessing) • [Connect on LinkedIn](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
