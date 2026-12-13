@@ -1373,7 +1373,7 @@ flowchart LR
 
 <a id="about-the-author"></a>
 
-# 👨‍💻 About the Author
+# 👨‍💻 About the Developer
 
 <div align="center">
 
