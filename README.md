@@ -1,149 +1,208 @@
 <div align="center">
 
-  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" alt="GitHub Forks">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?style=flat-square" alt="GitHub Last Commit">
-  </a>
+# 🧠 MACHINE LEARNING ROADMAP
 
-  ---
-# 🧠 MACHINE LEARNING
-# FROM FUNDAMENTALS TO ADVANCED
+### From Python Fundamentals to Advanced Machine Learning & Research
 
-### A Structured Learning Journey Through Machine Learning, Python & Neural Networks
-
-**Learn • Understand • Implement • Experiment • Build**
-
-<br>
-
-[![Python](https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=for-the-badge&logo=pandas)](https://pandas.pydata.org/)
-[![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy)](https://numpy.org/)
-
-<br>
-
-[📚 Course Modules](#-course-modules) &nbsp; • &nbsp;
-[🗺️ Roadmap](#️-learning-roadmap) &nbsp; • &nbsp;
-[🚀 Projects](#-practical-projects) &nbsp; • &nbsp;
-[⚙️ Setup](#-getting-started) &nbsp; • &nbsp;
-[👨‍💻 Developer](#-about-the-developer)
-
-
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Basic%20to%20Advanced-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-Development-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Research-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Neural%20Networks-Deep%20Learning-red?style=for-the-badge" />
 </p>
-</div>
 
+<p>
+  <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" />
+  <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Machine-Learning-Roadmap?style=social" />
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?color=blue" />
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Machine-Learning-Roadmap" />
+  <img src="https://komarev.com/ghpvc/?username=shahidazam2020-oss&label=Repository%20Views&color=brightgreen&style=flat" />
+</p>
 
----
+**Learn • Practice • Experiment • Build • Research**
 
-# 📌 ABOUT THIS REPOSITORY
-
-Welcome to my **Machine Learning Roadmap Repository**.
-
-This repository documents a structured learning journey from fundamental Machine Learning concepts to advanced algorithms, practical implementation, model evaluation, and Neural Networks.
-
-It combines theoretical understanding with hands-on Python programming, Jupyter Notebook exercises, data analysis, and practical Machine Learning projects.
-
-The primary objective is to develop a strong foundation in Machine Learning by understanding how algorithms work, implementing them using Python, evaluating their performance, and applying them to practical problems.
-
-### 🎯 Learning Focus
-
-| Area | Description |
-|:---|:---|
-| 🧠 ML Fundamentals | Understanding Machine Learning concepts |
-| 🐍 Python Programming | Implementing ML algorithms |
-| 🧹 Data Preprocessing | Cleaning and preparing datasets |
-| 📊 Exploratory Data Analysis | Discovering patterns and relationships |
-| 🎯 Supervised Learning | Classification and regression |
-| 🔍 Unsupervised Learning | Clustering and pattern discovery |
-| 📈 Model Evaluation | Measuring model performance |
-| 🤖 Neural Networks | Understanding artificial neural networks |
-| 🚀 Practical Projects | Applying ML concepts to real-world problems |
-
----
-
-# 📊 COURSE DASHBOARD
-
-<div align="center">
-
-| 📚 Course | 🗓️ Duration | 🎓 Level | 💻 Environment | 🚀 Projects |
-|:---:|:---:|:---:|:---:|:---:|
-| Machine Learning | 9 Weeks | Basic → Advanced | Python | Customer Segmentation |
+[Explore Repository](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap) • [View Research Project](https://github.com/shahidazam2020-oss/A-Comparative-Machine-Learning-Framework-for-Heart-Attack-Risk-Prediction-Using-Data-Preprocessing) • [Connect on LinkedIn](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
 
 </div>
 
-### 📚 Learning Modules
+---
 
-| Module | Learning Area | Navigation |
-|:---:|:---|:---:|
-| 01 | 🧠 Machine Learning Fundamentals | [Explore](#-week-01-machine-learning-fundamentals) |
-| 02 | 🧹 Data Preprocessing | [Explore](#-week-02-data-preprocessing) |
-| 03 | 📊 Exploratory Data Analysis | [Explore](#-week-03-exploratory-data-analysis) |
-| 04 | 🎯 Supervised Learning | [Explore](#-week-04-supervised-learning) |
-| 05 | 🔍 Classification Algorithms | [Explore](#-week-05-classification) |
-| 06 | 📈 Regression Algorithms | [Explore](#-week-06-regression) |
-| 07 | 🧩 Unsupervised Learning | [Explore](#-week-07-unsupervised-learning) |
-| 08 | ⚡ Advanced Machine Learning | [Explore](#-week-08-advanced-machine-learning) |
-| 09 | 🤖 Neural Networks | [Explore](#-week-09-neural-networks) |
-| 10 | 🛍️ Customer Segmentation | [Explore](#-customer-segmentation-project) |
+# 📑 Table of Contents
+
+- [📖 About This Repository](#-about-this-repository)
+- [🎯 Learning Objectives](#-learning-objectives)
+- [📊 Repository Dashboard](#-repository-dashboard)
+- [🗺️ Complete Machine Learning Roadmap](#️-complete-machine-learning-roadmap)
+- [📚 Course Modules](#-course-modules)
+- [🛠️ Machine Learning Workflow](#️-machine-learning-workflow)
+- [🤖 Machine Learning Algorithms](#-machine-learning-algorithms)
+- [⚖️ Advanced Machine Learning Techniques](#️-advanced-machine-learning-techniques)
+- [📊 Model Evaluation Metrics](#-model-evaluation-metrics)
+- [🚀 Practical Projects](#-practical-projects)
+- [🫀 Featured Research Project](#-featured-research-project)
+- [📊 Heart Attack Risk Prediction Dataset](#-heart-attack-risk-prediction-dataset)
+- [🔬 Research Methodology](#-research-methodology)
+- [⚖️ Class Imbalance Handling](#️-class-imbalance-handling)
+- [🏆 Experimental Findings](#-experimental-findings)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📁 Repository Structure](#-repository-structure)
+- [⚙️ Installation and Setup](#️-installation-and-setup)
+- [🚀 Execution Guide](#-execution-guide)
+- [🎓 Learning Outcomes](#-learning-outcomes)
+- [🔬 Research Contributions](#-research-contributions)
+- [⚠️ Research Limitations](#️-research-limitations)
+- [🔮 Future Learning and Research Directions](#-future-learning-and-research-directions)
+- [👨‍💻 About the Author](#-about-the-author)
+- [🌐 Connect With Me](#-connect-with-me)
+- [🤝 Contributions](#-contributions)
+- [📜 License](#-license)
+- [⭐ Support This Repository](#-support-this-repository)
 
 ---
 
-# 🗺️ LEARNING ROADMAP
+# 📖 About This Repository
 
-A progressive learning path that connects fundamental concepts with practical Machine Learning implementation.
+Welcome to my **Machine Learning Roadmap**, a structured learning and practical implementation repository designed to explore Machine Learning concepts from fundamental to advanced levels.
+
+This repository combines theoretical understanding, Python programming, data analysis, algorithm implementation, model development, evaluation techniques, Neural Networks, and practical Machine Learning projects.
+
+The learning journey progresses through weekly modules, gradually introducing the essential concepts required to understand and implement intelligent systems.
+
+Beyond fundamental learning, this repository also highlights the application of Machine Learning through practical projects and academic research.
+
+One of the major research applications connected with this roadmap is a comparative framework for **Heart Attack Risk Prediction**, integrating data preprocessing, feature engineering, class imbalance handling, seven Machine Learning algorithms, hyperparameter optimization, and five-fold cross-validation.
+
+### 💡 Core Learning Philosophy
 
 ```text
-             🧠 MACHINE LEARNING
-                      |
-                      ▼
-           01. ML Fundamentals
-                      |
-                      ▼
-           02. Data Preprocessing
-                      |
-                      ▼
-           03. Exploratory Data Analysis
-                      |
-                      ▼
-           04. Supervised Learning
-                      |
-                      ▼
-           05. Classification
-                      |
-                      ▼
-           06. Regression
-                      |
-                      ▼
-           07. Unsupervised Learning
-                      |
-                      ▼
-           08. Advanced Machine Learning
-                      |
-                      ▼
-           09. Neural Networks
-                      |
-                      ▼
-           10. Practical ML Projects
-                      |
-                      ▼
-               🚀 APPLICATION
+Python Programming
+       |
+       ▼
+Machine Learning Fundamentals
+       |
+       ▼
+Data Preprocessing
+       |
+       ▼
+Exploratory Data Analysis
+       |
+       ▼
+Supervised & Unsupervised Learning
+       |
+       ▼
+Advanced Machine Learning
+       |
+       ▼
+Neural Networks
+       |
+       ▼
+Practical Projects
+       |
+       ▼
+Research & Innovation
 ```
 
 ---
 
-# 📚 COURSE MODULES
+# 🎯 Learning Objectives
+
+The primary objectives of this repository are:
+
+- Understand Artificial Intelligence and Machine Learning fundamentals.
+- Develop Python programming skills for Machine Learning.
+- Learn data cleaning and preprocessing techniques.
+- Perform Exploratory Data Analysis (EDA).
+- Understand supervised and unsupervised learning.
+- Implement classification and regression algorithms.
+- Apply feature engineering and feature selection.
+- Understand model optimization and hyperparameter tuning.
+- Implement cross-validation techniques.
+- Handle imbalanced datasets using SMOTE and class weighting.
+- Evaluate models using multiple performance metrics.
+- Understand Artificial Neural Networks.
+- Develop practical Machine Learning projects.
+- Apply Machine Learning methodologies to real-world research problems.
+
+---
+
+# 📊 Repository Dashboard
+
+| Category | Details |
+|---|---|
+| 📚 Learning Area | Machine Learning |
+| 🗓️ Learning Structure | 9 Weekly Modules |
+| 🎓 Level | Basic to Advanced |
+| 🐍 Programming Language | Python |
+| 📓 Environment | Jupyter Notebook |
+| 🤖 Main Focus | Machine Learning and Neural Networks |
+| 📊 Data Analysis | Pandas, NumPy |
+| 📈 Visualization | Matplotlib, Seaborn |
+| ⚙️ ML Framework | Scikit-learn |
+| 🚀 Practical Projects | Customer Segmentation |
+| 🫀 Research Application | Heart Attack Risk Prediction |
+| 🔬 Research Techniques | SMOTE, Cross-Validation, Model Optimization |
+
+## 📈 Learning Progress
+
+| Learning Component | Progress |
+|---|---|
+| Machine Learning Fundamentals | ████████████████████ |
+| Python for Machine Learning | ████████████████████ |
+| Data Preprocessing | ████████████████████ |
+| Exploratory Data Analysis | ████████████████████ |
+| Supervised Learning | ████████████████████ |
+| Unsupervised Learning | ████████████████████ |
+| Model Evaluation | ████████████████████ |
+| Neural Networks | ████████████████████ |
+| Practical Projects | ████████████████████ |
+| Research Applications | ████████████████████ |
+
+*Progress indicators represent the learning areas documented in this repository, not a live completion tracker.*
+
+---
+
+# 🗺️ Complete Machine Learning Roadmap
+
+```mermaid
+flowchart TD
+    A["🐍 Python Programming"] --> B["🧠 ML Fundamentals"]
+    B --> C["🧹 Data Preprocessing"]
+    C --> D["📊 Exploratory Data Analysis"]
+    D --> E["🎯 Supervised Learning"]
+    E --> F["🔍 Classification"]
+    E --> G["📈 Regression"]
+    F --> H["🧩 Unsupervised Learning"]
+    G --> H
+    H --> I["⚙️ Advanced Machine Learning"]
+    I --> J["🤖 Neural Networks"]
+    J --> K["🚀 Practical Projects"]
+    K --> L["🔬 Research Applications"]
+```
+
+## 📚 Learning Modules
+
+| Module | Learning Area | Main Focus |
+|---|---|---|
+| 01 | Machine Learning Fundamentals | AI and ML concepts |
+| 02 | Data Preprocessing | Data cleaning and transformation |
+| 03 | Exploratory Data Analysis | Data exploration and visualization |
+| 04 | Supervised Learning | Predictive modeling |
+| 05 | Classification | Classification algorithms |
+| 06 | Regression | Numerical prediction |
+| 07 | Unsupervised Learning | Clustering and pattern discovery |
+| 08 | Advanced Machine Learning | Optimization and ensemble learning |
+| 09 | Neural Networks | Artificial Neural Networks |
+| 10 | Practical Projects | Applied Machine Learning |
+
+---
+
+# 📚 Course Modules
 
 ## 🧠 WEEK 01 — Machine Learning Fundamentals
 
 **Focus:** Understanding the foundations of Machine Learning.
 
-Topics covered:
+### Topics Covered
 
 - Introduction to Machine Learning.
 - Artificial Intelligence vs Machine Learning vs Deep Learning.
@@ -154,7 +213,7 @@ Topics covered:
 - Features and target variables.
 - Training and testing concepts.
 
-📂 **[Explore Week 01](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%201)**
+📂 **Learning Materials:** [ML Week 1](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%201)
 
 ---
 
@@ -162,19 +221,20 @@ Topics covered:
 
 **Focus:** Preparing raw datasets for Machine Learning models.
 
-Topics covered:
+### Topics Covered
 
 - Data cleaning.
 - Handling missing values.
-- Duplicate records.
-- Categorical data.
+- Duplicate record detection.
+- Categorical data processing.
 - Encoding techniques.
 - Feature scaling.
 - Normalization.
 - Standardization.
 - Training and testing data splitting.
+- Data transformation.
 
-📂 **[Explore Week 02](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%202)**
+📂 **Learning Materials:** [ML Week 2](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%202)
 
 ---
 
@@ -182,7 +242,7 @@ Topics covered:
 
 **Focus:** Understanding datasets before developing predictive models.
 
-Topics covered:
+### Topics Covered
 
 - Descriptive statistics.
 - Data distributions.
@@ -191,8 +251,9 @@ Topics covered:
 - Data visualization.
 - Feature relationships.
 - Exploratory analysis using Python.
+- Statistical interpretation.
 
-📂 **[Explore Week 03](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%203)**
+📂 **Learning Materials:** [ML Week 3](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%203)
 
 ---
 
@@ -200,7 +261,7 @@ Topics covered:
 
 **Focus:** Understanding predictive Machine Learning.
 
-Topics covered:
+### Topics Covered
 
 - Introduction to supervised learning.
 - Regression fundamentals.
@@ -211,7 +272,7 @@ Topics covered:
 - Model fitting.
 - Basic model comparison.
 
-📂 **[Explore Week 04 – Pandas](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%204/Pandas)**
+📂 **Learning Materials:** [Week 4 — Pandas](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%204)
 
 ---
 
@@ -219,7 +280,7 @@ Topics covered:
 
 **Focus:** Learning algorithms used for classification problems.
 
-Topics covered:
+### Topics Covered
 
 - Logistic Regression.
 - K-Nearest Neighbors.
@@ -232,7 +293,7 @@ Topics covered:
 - Recall.
 - F1-Score.
 
-📂 **[Explore Week 05](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%205)**
+📂 **Learning Materials:** [ML Week 5](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%205)
 
 ---
 
@@ -240,7 +301,7 @@ Topics covered:
 
 **Focus:** Predicting continuous numerical values using Machine Learning.
 
-Topics covered:
+### Topics Covered
 
 - Linear Regression.
 - Multiple Linear Regression.
@@ -252,7 +313,7 @@ Topics covered:
 - Root Mean Squared Error (RMSE).
 - R² Score.
 
-📂 **[Explore Week 06 – Scikit-learn](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%206/SKLearn)**
+📂 **Learning Materials:** [Week 6 — Scikit-learn](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%206)
 
 ---
 
@@ -260,7 +321,7 @@ Topics covered:
 
 **Focus:** Discovering hidden structures and patterns in datasets.
 
-Topics covered:
+### Topics Covered
 
 - Introduction to clustering.
 - K-Means Clustering.
@@ -269,8 +330,9 @@ Topics covered:
 - Choosing the number of clusters.
 - Elbow Method.
 - Cluster visualization.
+- Customer segmentation concepts.
 
-📂 **[Explore Week 07](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%207)**
+📂 **Learning Materials:** [ML Week 7](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%207)
 
 ---
 
@@ -278,7 +340,7 @@ Topics covered:
 
 **Focus:** Moving beyond basic algorithms toward advanced ML techniques.
 
-Topics covered:
+### Topics Covered
 
 - Model optimization.
 - Cross-validation.
@@ -287,8 +349,9 @@ Topics covered:
 - Model comparison.
 - Ensemble learning.
 - Advanced evaluation techniques.
+- Model performance improvement.
 
-📂 **[Explore Week 08](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%208)**
+📂 **Learning Materials:** [ML Week 8](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/ML%20Week%208)
 
 ---
 
@@ -296,7 +359,7 @@ Topics covered:
 
 **Focus:** Understanding the foundations of Artificial Neural Networks and Deep Learning.
 
-Topics covered:
+### Topics Covered
 
 - Artificial Neural Networks.
 - Neurons.
@@ -309,143 +372,25 @@ Topics covered:
 - Neural Network training.
 - Model evaluation.
 
-📂 **[Explore Neural Networks](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/NN%20Weak%201)**
+📂 **Learning Materials:** [Neural Networks Module](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/NN%20Weak%201)
 
 ### 🧬 Neural Network Architecture
 
-```text
-       INPUT LAYER
-           |
-           ▼
-    ┌──────────────┐
-    │ HIDDEN LAYER │
-    │  ○  ○  ○  ○  │
-    └──────┬───────┘
-           |
-           ▼
-    ┌──────────────┐
-    │ HIDDEN LAYER │
-    │   ○  ○  ○    │
-    └──────┬───────┘
-           |
-           ▼
-    ┌──────────────┐
-    │ OUTPUT LAYER │
-    │     ○  ○     │
-    └──────────────┘
+```mermaid
+flowchart TD
+    A["Input Layer"] --> B["Hidden Layer 1"]
+    B --> C["Hidden Layer 2"]
+    C --> D["Output Layer"]
 ```
 
 ---
 
-# 🚀 PRACTICAL PROJECTS
+# 🛠️ Machine Learning Workflow
 
-## 🛍️ Customer Segmentation
-
-**Domain:** Machine Learning | Unsupervised Learning | Business Analytics
-
-A practical Machine Learning project focused on identifying meaningful customer groups based on customer characteristics and behavioral patterns.
-
-### 🎯 Project Objective
-
-The primary objective is to explore customer data and apply clustering techniques to identify distinct customer segments.
-
-Customer segmentation can help businesses understand customer behavior and support data-driven decision-making.
-
-### 🔬 Project Workflow
-
-```text
-       📂 Customer Dataset
-                |
-                ▼
-        🧹 Data Cleaning
-                |
-                ▼
-        📊 Exploratory Analysis
-                |
-                ▼
-        ⚙️ Feature Preparation
-                |
-                ▼
-        🧠 Clustering Algorithm
-                |
-                ▼
-        🔍 Customer Segments
-                |
-                ▼
-        📈 Visualization
-                |
-                ▼
-        💡 Business Insights
-```
-
-### 🔍 Key Concepts
-
-- Data exploration.
-- Data preprocessing.
-- Feature selection.
-- K-Means clustering.
-- Cluster analysis.
-- Customer profiling.
-- Data visualization.
-
-### 📂 Project Location
-
-**[Open Customer Segmentation Project](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/Projects/CustomerSegmentation)**
-
----
-
-# 🛠️ TECHNOLOGY STACK
-
-<div align="center">
-
-### 🐍 Programming Language
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 📊 Data Processing & Analysis
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-### 📈 Data Visualization
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0?style=flat-square)
-
-### 🤖 Machine Learning
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-### 💻 Development Environment
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-</div>
-
-### 📦 Main Python Libraries
-
-```python
-import numpy as np
-import pandas as pd
-
-import matplotlib.pyplot as plt
-import seaborn as sns
-
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-from sklearn.metrics import accuracy_score
-from sklearn.cluster import KMeans
-```
-
----
-
-# 🔄 MACHINE LEARNING WORKFLOW
-
-The repository introduces the major stages of a typical Machine Learning workflow.
+A typical Machine Learning project follows a structured process from problem identification to model evaluation.
 
 | Step | Process | Purpose |
-|:---:|:---|:---|
+|---|---|---|
 | 01 | Problem Definition | Identify the problem |
 | 02 | Data Collection | Gather relevant information |
 | 03 | Data Understanding | Explore the dataset |
@@ -459,250 +404,625 @@ The repository introduces the major stages of a typical Machine Learning workflo
 | 11 | Visualization | Communicate results |
 | 12 | Interpretation | Draw meaningful conclusions |
 
+### 🔄 Complete Workflow
+
+```mermaid
+flowchart TD
+    A["📂 Data Collection"] --> B["🧹 Data Cleaning"]
+    B --> C["📊 Exploratory Data Analysis"]
+    C --> D["⚙️ Feature Engineering"]
+    D --> E["🔀 Train/Test Split"]
+    E --> F["🤖 Model Development"]
+    F --> G["📈 Model Evaluation"]
+    G --> H["⚙️ Hyperparameter Optimization"]
+    H --> I["🔄 Cross-Validation"]
+    I --> J["🏆 Model Comparison"]
+    J --> K["📊 Results and Interpretation"]
+```
+
 ---
 
-# 📁 REPOSITORY STRUCTURE
+# 🤖 Machine Learning Algorithms
 
-The repository is organized into weekly learning modules, supporting notebooks, assignments, and a practical project.
+This roadmap introduces different Machine Learning algorithms and their applications.
+
+## 🎯 Supervised Learning
+
+### Classification Algorithms
+
+| Algorithm | Category | Application |
+|---|---|---|
+| Logistic Regression | Linear Classification | Binary classification |
+| K-Nearest Neighbors | Instance-Based Learning | Pattern classification |
+| Decision Tree | Tree-Based Learning | Decision making |
+| Random Forest | Ensemble Learning | Predictive classification |
+| Support Vector Machine | Margin-Based Learning | Classification |
+| Gradient Boosting | Boosting | Predictive modeling |
+| AdaBoost | Adaptive Boosting | Classification |
+| LightGBM | Gradient Boosting | Efficient tree-based learning |
+| Multi-Layer Perceptron | Neural Network | Nonlinear classification |
+
+### Regression Algorithms
+
+- Linear Regression.
+- Multiple Linear Regression.
+- Regression-based predictive modeling.
+
+## 🧩 Unsupervised Learning
+
+| Algorithm / Technique | Purpose |
+|---|---|
+| K-Means Clustering | Group similar observations |
+| Cluster Analysis | Discover data patterns |
+| Elbow Method | Estimate cluster count |
+| Customer Segmentation | Identify customer groups |
+
+---
+
+# ⚖️ Advanced Machine Learning Techniques
+
+Advanced Machine Learning requires more than simply training an algorithm. Model reliability depends on preprocessing, feature preparation, validation, optimization, and appropriate evaluation.
+
+## 1. 🧹 Data Preprocessing
+
+- Missing value handling.
+- Duplicate detection.
+- Outlier investigation.
+- Data transformation.
+- Categorical encoding.
+- Feature scaling.
+- Normalization.
+- Standardization.
+
+## 2. 🔍 Feature Engineering and Selection
+
+- Feature preparation.
+- Relevant feature identification.
+- Feature transformation.
+- Feature selection.
+- Understanding feature relationships.
+
+## 3. ⚖️ Class Imbalance Handling
+
+- Synthetic Minority Oversampling Technique (SMOTE).
+- Class weighting.
+- Oversampling concepts.
+- Undersampling concepts.
+
+## 4. ⚙️ Hyperparameter Optimization
+
+- Parameter search.
+- Model configuration.
+- Hyperparameter tuning.
+- Model comparison.
+- Optimization using validation data.
+
+## 5. 🔄 Cross-Validation
+
+- K-Fold Cross-Validation.
+- Five-Fold Cross-Validation.
+- Stratified Cross-Validation.
+- Performance comparison across validation folds.
+
+## 6. 🌲 Ensemble Learning
+
+- Random Forest.
+- Gradient Boosting.
+- AdaBoost.
+- LightGBM.
+
+---
+
+# 📊 Model Evaluation Metrics
+
+Model evaluation is an essential part of Machine Learning because different metrics reveal different aspects of predictive performance.
+
+| Metric | Purpose |
+|---|---|
+| Accuracy | Overall classification correctness |
+| Precision | Correctness of positive predictions |
+| Recall | Ability to identify actual positive cases |
+| F1-Score | Balance between precision and recall |
+| ROC-AUC | Discrimination between positive and negative classes |
+| Confusion Matrix | Detailed classification outcomes |
+| Balanced Accuracy | Performance across both classes |
+| MAE | Average absolute prediction error |
+| MSE | Average squared prediction error |
+| RMSE | Square root of average squared error |
+| R² Score | Explained variance in regression |
+
+### 📐 Classification Formulas
+
+**Accuracy**
+
+```text
+(TP + TN) / (TP + TN + FP + FN)
+```
+
+**Precision**
+
+```text
+TP / (TP + FP)
+```
+
+**Recall**
+
+```text
+TP / (TP + FN)
+```
+
+**F1-Score**
+
+```text
+2 × (Precision × Recall) / (Precision + Recall)
+```
+
+Where:
+
+| Symbol | Meaning |
+|---|---|
+| TP | True Positive |
+| TN | True Negative |
+| FP | False Positive |
+| FN | False Negative |
+
+### ❤️ Why Recall Matters
+
+In healthcare-related prediction problems, false negatives can be particularly important because they represent actual positive cases that a model fails to identify.
+
+Therefore, evaluating Recall, Precision, F1-Score, and ROC-AUC alongside Accuracy provides a more complete understanding of model performance.
+
+---
+
+# 🚀 Practical Projects
+
+This repository includes practical Machine Learning implementations that connect theoretical knowledge with real-world applications.
+
+## 🛍️ Project 1 — Customer Segmentation
+
+**Domain:** Machine Learning | Unsupervised Learning | Business Analytics
+
+A practical project focused on identifying meaningful customer groups based on customer characteristics and behavioral patterns.
+
+### 🎯 Project Objectives
+
+- Explore customer data.
+- Perform data preprocessing.
+- Identify relevant features.
+- Apply clustering techniques.
+- Analyze customer groups.
+- Visualize customer segments.
+- Extract business insights.
+
+### 🔬 Project Workflow
+
+```mermaid
+flowchart TD
+    A["Customer Dataset"] --> B["Data Cleaning"]
+    B --> C["Exploratory Analysis"]
+    C --> D["Feature Preparation"]
+    D --> E["K-Means Clustering"]
+    E --> F["Customer Segments"]
+    F --> G["Visualization"]
+    G --> H["Business Insights"]
+```
+
+### 🔍 Key Concepts
+
+- Data exploration.
+- Data preprocessing.
+- Feature selection.
+- K-Means clustering.
+- Cluster analysis.
+- Customer profiling.
+- Data visualization.
+
+📂 **Project Location:** [Customer Segmentation](https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap/tree/master/Projects/CustomerSegmentation)
+
+---
+
+# 🫀 Featured Research Project
+
+## A Comparative Machine Learning Framework for Heart Attack Risk Prediction
+
+**Research Domain:** Healthcare AI | Predictive Modeling | Machine Learning
+
+This research project demonstrates how the concepts covered in the Machine Learning roadmap can be applied to a real-world healthcare prediction problem.
+
+The research investigates a comparative Machine Learning framework for heart attack risk prediction using systematic data preprocessing, feature preparation, class imbalance handling, model optimization, and five-fold cross-validation.
+
+### 🎯 Research Objectives
+
+- Develop a comparative Machine Learning framework.
+- Apply systematic data preprocessing.
+- Identify relevant predictive features.
+- Address class imbalance.
+- Compare seven supervised Machine Learning algorithms.
+- Optimize model hyperparameters.
+- Apply five-fold cross-validation.
+- Evaluate predictive performance using multiple metrics.
+- Investigate minority-class detection capabilities.
+- Analyze the strengths and limitations of different algorithms.
+
+### 📌 Research Highlights
+
+| Research Component | Description |
+|---|---|
+| 🫀 Research Domain | Healthcare AI |
+| 🤖 Learning Approach | Supervised Machine Learning |
+| 🎯 Prediction Task | Binary Classification |
+| 📊 Dataset | Heart Attack Risk Prediction |
+| 🧹 Preprocessing | Data Cleaning and Feature Preparation |
+| ⚖️ Class Balancing | SMOTE and Class Weighting |
+| 🔄 Validation | Five-Fold Cross-Validation |
+| ⚙️ Optimization | Hyperparameter Optimization |
+| 🏆 Algorithms | Seven ML Models |
+| 📈 Evaluation | Multiple Classification Metrics |
+
+### 📂 Access the Complete Research
+
+[**Open Heart Attack Risk Prediction Research Repository**](https://github.com/shahidazam2020-oss/A-Comparative-Machine-Learning-Framework-for-Heart-Attack-Risk-Prediction-Using-Data-Preprocessing)
+
+---
+
+# 📊 Heart Attack Risk Prediction Dataset
+
+The research uses the Heart Attack Risk Prediction dataset obtained from Kaggle.
+
+### 📌 Dataset Information
+
+| Property | Details |
+|---|---|
+| Dataset | Heart Attack Risk Prediction |
+| Source | Kaggle |
+| Original Observations | 5,022 |
+| Original Class Distribution | 2,511 per class |
+| Problem Type | Binary Classification |
+| Target Variable | Heart Attack Risk |
+| Data Format | CSV |
+
+### 🎯 Target Variable
+
+`Heart Attack Risk`
+
+| Target Value | Description |
+|---|---|
+| 0 | No Heart Attack Risk |
+| 1 | Heart Attack Risk |
+
+### 🔍 Dataset Feature Categories
+
+| Category | Features |
+|---|---|
+| 👤 Demographic | Age, Sex |
+| ❤️ Cardiovascular | Cholesterol, Systolic BP, Diastolic BP |
+| 🚬 Lifestyle | Smoking, Alcohol Consumption, Exercise |
+| 🩺 Medical | Diabetes, Family History, Previous Heart Problems |
+| ⚖️ Physical | BMI, Obesity |
+| 🧠 Other Factors | Stress Level, Sleep, Physical Activity |
+
+---
+
+# 🔬 Research Methodology
+
+The research follows a quantitative Machine Learning methodology integrating data preprocessing, feature selection, class balancing, model development, optimization, validation, and performance evaluation.
+
+### 🧭 Complete Research Workflow
+
+```mermaid
+flowchart TD
+    A["🫀 Heart Attack Dataset"] --> B["🧹 Data Preprocessing"]
+    B --> C["🔍 Feature Selection"]
+    C --> D["⚖️ Class Imbalance Handling"]
+
+    D --> E["🔵 SMOTE"]
+    D --> F["🟣 Class Weighting"]
+
+    E --> G["🤖 Model Training"]
+    F --> G
+
+    G --> H["⚙️ Hyperparameter Optimization"]
+    H --> I["🔄 Five-Fold Cross-Validation"]
+    I --> J["📊 Performance Evaluation"]
+    J --> K["🏆 Model Comparison"]
+    K --> L["❤️ Risk Prediction"]
+```
+
+### ⚙️ Experimental Configuration
+
+| Configuration | Description |
+|---|---|
+| Learning Task | Binary Classification |
+| Train-Test Split | 80:20 |
+| Cross-Validation | 5-Fold |
+| Imbalance Handling | SMOTE and Class Weighting |
+| Algorithms | 7 Machine Learning Models |
+| Programming Language | Python |
+| Evaluation | Multiple Classification Metrics |
+
+---
+
+# 🧹 Data Preprocessing
+
+Data preprocessing is an essential stage in developing reliable Machine Learning models.
+
+### Preprocessing Components
+
+- Handling missing values.
+- Identifying duplicate records.
+- Examining inconsistent observations.
+- Investigating potential outliers.
+- Performing feature preparation.
+- Applying feature selection.
+- Preparing data for Machine Learning algorithms.
+
+### Why Data Preprocessing?
+
+| Component | Purpose |
+|---|---|
+| Data Cleaning | Improve data quality |
+| Missing Value Handling | Address incomplete observations |
+| Duplicate Detection | Identify repeated records |
+| Outlier Investigation | Examine unusual observations |
+| Feature Preparation | Prepare variables for model development |
+| Feature Selection | Identify relevant predictive information |
+
+---
+
+# ⚖️ Class Imbalance Handling
+
+Class imbalance can affect the ability of Machine Learning models to identify minority-class observations.
+
+The research incorporates two important approaches.
+
+## 1. 🔵 Synthetic Minority Oversampling Technique (SMOTE)
+
+SMOTE generates synthetic minority-class observations to improve class representation during model training.
+
+### SMOTE Distribution
+
+| Class | Original Distribution | After SMOTE |
+|---|---:|---:|
+| No Heart Attack Risk (0) | 2,511 | 4,499 |
+| Heart Attack Risk (1) | 2,511 | 4,499 |
+
+## 2. 🟣 Class Weighting
+
+Class weighting assigns different importance to classes during model training to help address classification bias.
+
+### Comparison
+
+| Technique | Main Purpose |
+|---|---|
+| SMOTE | Generates synthetic training observations |
+| Class Weighting | Adjusts the importance of different classes |
+
+> **Important:** SMOTE should be applied only to training data. Applying oversampling before splitting the dataset can introduce data leakage and produce overly optimistic results.
+
+---
+
+# 🤖 Seven Machine Learning Models
+
+The research compares seven supervised Machine Learning algorithms.
+
+| No. | Algorithm | Category |
+|---|---|---|
+| 01 | 📈 Logistic Regression | Linear Classification |
+| 02 | 🌳 Decision Tree | Tree-Based Learning |
+| 03 | 🌲 Random Forest | Ensemble Learning |
+| 04 | 🚀 Gradient Boosting | Boosting Algorithm |
+| 05 | ⚡ LightGBM | Gradient Boosting |
+| 06 | 🔥 AdaBoost | Adaptive Boosting |
+| 07 | 🧠 Multi-Layer Perceptron (MLP) | Neural Network |
+
+### Individual Algorithm Overview
+
+**1. Logistic Regression**
+
+A statistical classification algorithm used as a baseline for predicting binary outcomes.
+
+**2. Decision Tree**
+
+A tree-based learning algorithm that identifies patterns and relationships through decision rules.
+
+**3. Random Forest**
+
+An ensemble learning technique that combines multiple decision trees to improve prediction robustness.
+
+**4. Gradient Boosting**
+
+A boosting approach that sequentially develops models to improve predictive performance.
+
+**5. LightGBM**
+
+An efficient gradient-boosting framework designed for scalable tree-based learning.
+
+**6. AdaBoost**
+
+An adaptive boosting algorithm that focuses on observations incorrectly classified by previous learners.
+
+**7. Multi-Layer Perceptron (MLP)**
+
+A neural network architecture capable of learning complex nonlinear relationships in structured data.
+
+---
+
+# ⚙️ Hyperparameter Optimization
+
+Hyperparameter optimization is incorporated to identify suitable configurations for Machine Learning algorithms.
+
+### Optimization Workflow
+
+```mermaid
+flowchart LR
+    A["Machine Learning Model"] --> B["Hyperparameter Search"]
+    B --> C["Model Validation"]
+    C --> D["Performance Comparison"]
+    D --> E["Optimized Configuration"]
+    E --> F["Final Evaluation"]
+```
+
+### Optimization Objectives
+
+- Identify suitable model configurations.
+- Improve predictive performance.
+- Compare different parameter combinations.
+- Evaluate model stability.
+- Support fair algorithm comparison.
+
+---
+
+# 🔄 Five-Fold Cross-Validation
+
+Five-fold cross-validation is used to assess model performance across different subsets of training data.
+
+### Validation Structure
+
+```mermaid
+flowchart TD
+    A["Training Dataset"] --> B["Fold 1"]
+    A --> C["Fold 2"]
+    A --> D["Fold 3"]
+    A --> E["Fold 4"]
+    A --> F["Fold 5"]
+
+    B --> G["Validation Results"]
+    C --> G
+    D --> G
+    E --> G
+    F --> G
+
+    G --> H["Average Performance"]
+```
+
+### Benefits
+
+- Better assessment of model performance.
+- Reduced dependence on a single validation split.
+- More comprehensive evaluation.
+- Improved comparison between algorithms.
+
+---
+
+# 🏆 Experimental Findings
+
+The research demonstrates that different algorithms perform differently depending on the evaluation criteria.
+
+### 📊 Overall Model Comparison
+
+| Machine Learning Model | Approx. Accuracy | Key Observation |
+|---|---:|---|
+| 🌲 Random Forest | 64% | Strong overall classification |
+| 📈 Logistic Regression | 64% | Competitive overall performance |
+| 🚀 Gradient Boosting | 63% | Strong ensemble performance |
+| ⚡ LightGBM | 62% | Competitive predictive performance |
+| 🌳 Decision Tree | 54% | Better minority-class detection |
+| 🧠 MLP Neural Network | 54% | Better heart attack case detection |
+
+*Values are approximate and based on the reported experimental results. AdaBoost is included in the model comparison, but no separate accuracy figure is reported in this summary.*
+
+### 🔥 Random Forest Performance
+
+Reported approximate performance:
+
+| Metric | Performance |
+|---|---:|
+| Accuracy | 64.3% |
+| Precision | 49.4% |
+
+### ❤️ Minority-Class Detection
+
+An important finding is that the algorithm achieving the highest overall accuracy is not necessarily the most effective at identifying heart attack-risk cases.
+
+The Decision Tree and MLP Neural Network demonstrated comparatively stronger minority-class detection through higher Recall and F1-Score.
+
+### 📈 ROC-AUC Analysis
+
+The reported ROC-AUC values were relatively close to random classification.
+
+This indicates that the models demonstrated limited class-separation capability on the evaluated dataset.
+
+### 💡 Important Research Observation
+
+> Accuracy alone is insufficient for evaluating healthcare prediction models. Recall, Precision, F1-Score, and ROC-AUC provide additional insights into the ability of models to identify high-risk cases.
+
+---
+
+# 🛠️ Technology Stack
+
+This repository combines Python programming, data science libraries, Machine Learning frameworks, and research tools.
+
+### 🐍 Programming Language
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### 📚 Libraries and Tools
+
+| Technology | Purpose |
+|---|---|
+| 🐍 Python | Machine Learning implementation |
+| 📓 Jupyter Notebook | Experimental development |
+| 🐼 Pandas | Data processing |
+| 🔢 NumPy | Numerical computation |
+| 🤖 Scikit-learn | Machine Learning algorithms |
+| ⚖️ Imbalanced-learn | SMOTE and class balancing |
+| 📊 Matplotlib | Data visualization |
+| 🎨 Seaborn | Statistical visualization |
+| 📈 Plotly | Interactive visualization |
+| ⚡ LightGBM | Gradient boosting |
+| 📋 SPSS | Statistical analysis |
+
+### 🏷️ Technology Badges
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/LightGBM-017CEE?style=flat-square" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+</p>
+
+### 📦 Example Python Imports
+
+```python
+import numpy as np
+import pandas as pd
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+import plotly.express as px
+
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.metrics import (
+    accuracy_score,
+    precision_score,
+    recall_score,
+    f1_score,
+    roc_auc_score,
+    confusion_matrix
+)
+
+from sklearn.cluster import KMeans
+
+from imblearn.over_sampling import SMOTE
+
+from lightgbm import LGBMClassifier
+```
+
+---
+
+# 📁 Repository Structure
+
+The repository is organized into weekly learning modules, supporting notebooks, assignments, and practical projects.
 
 ```text
 Machine-Learning-Roadmap/
 │
 ├── 📂 ML Week 1/
-│
-├── 📂 ML Week 2/
-│
-├── 📂 ML Week 3/
-│
-├── 📂 ML Week 4/
-│   └── 📂 Pandas/
-│
-├── 📂 ML Week 5/
-│
-├── 📂 ML Week 6/
-│   └── 📂 SKLearn/
-│
-├── 📂 ML Week 7/
-│
-├── 📂 ML Week 8/
-│
-├── 📂 NN Weak 1/
-│
-├── 📂 Projects/
-│   └── 📂 CustomerSegmentation/
-│
-├── 📓 ML assignment (2).ipynb
-├── 📓 ML assignment (3).ipynb
-├── 📓 ml assignment.ipynb
-│
-├── 📓 calendar bg.ipynb
-├── 📓 calender.ipynb
-├── 📓 train_analysis_notebook.ipynb
-│
-├── 📄 .gitattributes
-├── 📄 .gitignore
-├── 📄 README.md
-│
-└── 📘 Starting Out with Python
-    [Reference PDF]
-```
-
----
-
-# 🚀 GETTING STARTED
-
-Follow these steps to explore the Machine Learning implementations.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/shahidazam2020-oss/Machine-Learning-Roadmap.git
-```
-
-### 2. Navigate to the Repository
-
-```bash
-cd Machine-Learning-Roadmap
-```
-
-### 3. Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### 4. Activate the Environment
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-**Linux / macOS:**
-
-```bash
-source venv/bin/activate
-```
-
-### 5. Install Required Libraries
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-```
-
-### 6. Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-### 7. Start Learning
-
-Navigate to the relevant weekly folder and open the required Jupyter Notebook.
-
-Execute the notebook cells to explore the concepts and implementations.
-
-**Note:** Individual notebooks may require additional dependencies or datasets.
-
----
-
-# 🎓 LEARNING OUTCOMES
-
-Through this learning journey, the following skills and concepts are explored:
-
-- 🧠 Understanding Machine Learning fundamentals.
-- 🐍 Python programming for Machine Learning.
-- 🧹 Data cleaning and preprocessing.
-- 📊 Exploratory Data Analysis.
-- 🎯 Supervised Learning algorithms.
-- 🔍 Classification techniques.
-- 📈 Regression modeling.
-- 🧩 Unsupervised Learning.
-- ⚙️ Feature engineering.
-- 📉 Model evaluation techniques.
-- 🤖 Neural Network fundamentals.
-- 🛍️ Practical Machine Learning projects.
-
----
-
-# 📸 VISUAL PROJECT GALLERY
-
-A dedicated visual gallery can make the repository more engaging.
-
-Recommended screenshots to add:
-
-```text
-assets/
-└── screenshots/
-    ├── customer-segmentation.png
-    ├── exploratory-data-analysis.png
-    ├── classification-results.png
-    ├── regression-analysis.png
-    └── clustering-visualization.png
-```
-
-Once actual screenshots are uploaded, they can be embedded here to demonstrate your Python implementations and project outputs.
-
----
-
-# 🔮 FUTURE LEARNING DIRECTIONS
-
-Potential areas for further exploration include:
-
-- Deep Learning with TensorFlow and PyTorch.
-- Convolutional Neural Networks (CNNs).
-- Recurrent Neural Networks (RNNs).
-- Natural Language Processing.
-- Computer Vision.
-- Transfer Learning.
-- Model Deployment.
-- MLOps and Model Monitoring.
-- Generative AI and Large Language Models.
-
----
-
-# 📜 LICENSE
-
-No explicit open-source license is currently specified for this repository.
-
-Please contact the repository owner regarding permissions before redistributing or reusing its contents.
-
-
----
-
-# 👨‍💻 ABOUT THE DEVELOPER
-
-<div align="center">
-
-## Shahid Azam
-
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
-
-Institute of Management Sciences, Peshawar, Pakistan
-
-Interested in Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Research.
-
-</div>
-
-- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📧 **Email:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
-
-
-<div align="center">
-  
-### 🔬 Research Interests
-
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity •  🌐 IoT
-
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning`· `Healthcare AI` · `Predictive Modeling` · `Explainable AI`· `Natural Language Processing`· `Large Language Models` · `IOT`
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shahid-azam-mughal-787b58235)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate)](https://www.researchgate.net/profile/Shahid-Azam-5)
-[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0001-6825-8863)
-
-</div>
-
----
-# ⭐ If You Find This Project Useful
-
-If this project helps you understand machine learning for healthcare prediction, consider:
-
-⭐ **Starring the repository**
-
-🍴 **Forking the project**
-
-🐛 **Opening an issue**
-
-💡 **Sharing suggestions**
-
-🤝 **Contributing improvements**
-
----
-<p align="center">
-  <b>🧠 Learn Machine Learning • 💻 Build Models • 📊 Analyze Data • 🚀 Create Projects</b>
-</p>
-
-<p align="center">
-  Made with ❤️ for learning, experimentation, and continuous improvement.
-</p>
-<p align="center">
- <strong>Made with ❤️ by Shahid Azam</strong>
-</p>
-
----
-### 🧠 Learn • Code • Experiment • Innovate
-
-**Building Machine Learning Knowledge Through Practical Implementation.**
-
-<br>
-
-Developed with ❤️ by **Shahid Azam**
-
-[⬆ Back to Top](#-machine-learning)
+│   └── Machine
