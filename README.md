@@ -487,7 +487,7 @@ This roadmap introduces different Machine Learning algorithms and their applicat
 
 # ⚖️ Advanced Machine Learning Techniques
 
-Advanced Machine Learning requires more than simply training an algorithm. Model reliability depends on preprocessing, feature preparation, validation, optimization, and appropriate evaluation.
+**Advanced Machine Learning requires more than simply training an algorithm. Model reliability depends on preprocessing, feature preparation, validation, optimization, and appropriate evaluation.**
 
 ## 1. 🧹 Data Preprocessing
 
