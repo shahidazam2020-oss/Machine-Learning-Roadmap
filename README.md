@@ -598,7 +598,7 @@ Where:
 
 **In healthcare-related prediction problems, false negatives can be particularly important because they represent actual positive cases that a model fails to identify.**
 
-Therefore, evaluating Recall, Precision, F1-Score, and ROC-AUC alongside Accuracy provides a more complete understanding of model performance.
+**Therefore, evaluating Recall, Precision, F1-Score, and ROC-AUC alongside Accuracy provides a more complete understanding of model performance.**
 
 ---
 
