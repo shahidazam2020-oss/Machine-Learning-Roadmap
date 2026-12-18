@@ -612,7 +612,7 @@ Where:
 
 **Domain:** Machine Learning | Unsupervised Learning | Business Analytics
 
-A practical project focused on identifying meaningful customer groups based on customer characteristics and behavioral patterns.
+**A practical project focused on identifying meaningful customer groups based on customer characteristics and behavioral patterns.**
 
 ### 🎯 Project Objectives
 
