@@ -120,7 +120,7 @@ Research & Innovation
 
 # 🎯 Learning Objectives
 
-The primary objectives of this repository are:
+**The primary objectives of this repository are:**
 
 - Understand Artificial Intelligence and Machine Learning fundamentals.
 - Develop Python programming skills for Machine Learning.
