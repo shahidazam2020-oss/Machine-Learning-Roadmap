@@ -862,7 +862,7 @@ The research compares seven supervised Machine Learning algorithms.
 
 **1. Logistic Regression**
 
-A statistical classification algorithm used as a baseline for predicting binary outcomes.
+**A statistical classification algorithm used as a baseline for predicting binary outcomes.**
 
 **2. Decision Tree**
 
