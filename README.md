@@ -606,7 +606,7 @@ Therefore, evaluating Recall, Precision, F1-Score, and ROC-AUC alongside Accurac
 
 # 🚀 Practical Projects
 
-This repository includes practical Machine Learning implementations that connect theoretical knowledge with real-world applications.
+**This repository includes practical Machine Learning implementations that connect theoretical knowledge with real-world applications.**
 
 ## 🛍️ Project 1 — Customer Segmentation
 
