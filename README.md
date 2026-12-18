@@ -409,7 +409,7 @@ flowchart TD
 
 # 🛠️ Machine Learning Workflow
 
-A typical Machine Learning project follows a structured process from problem identification to model evaluation.
+**A typical Machine Learning project follows a structured process from problem identification to model evaluation.**
 
 | Step | Process | Purpose |
 |---|---|---|
