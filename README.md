@@ -543,7 +543,7 @@ This roadmap introduces different Machine Learning algorithms and their applicat
 
 # 📊 Model Evaluation Metrics
 
-Model evaluation is an essential part of Machine Learning because different metrics reveal different aspects of predictive performance.
+**Model evaluation is an essential part of Machine Learning because different metrics reveal different aspects of predictive performance.**
 
 | Metric | Purpose |
 |---|---|
