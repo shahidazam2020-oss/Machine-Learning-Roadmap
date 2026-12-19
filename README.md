@@ -173,7 +173,7 @@ Research & Innovation
 | Practical Projects | ████████████████████ |
 | Research Applications | ████████████████████ |
 
-*These indicators represent documented learning areas, not a live completion tracker.*
+**These indicators represent documented learning areas, not a live completion tracker.**
 
 ---
 
