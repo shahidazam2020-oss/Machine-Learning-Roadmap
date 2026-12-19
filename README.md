@@ -810,7 +810,7 @@ flowchart TD
 
 # ⚖️ Class Imbalance Handling
 
-Class imbalance can affect the ability of Machine Learning models to identify minority-class observations.
+**Class imbalance can affect the ability of Machine Learning models to identify minority-class observations.**
 
 The research incorporates two important approaches.
 
