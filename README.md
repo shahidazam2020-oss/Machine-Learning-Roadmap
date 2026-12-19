@@ -812,7 +812,7 @@ flowchart TD
 
 **Class imbalance can affect the ability of Machine Learning models to identify minority-class observations.**
 
-The research incorporates two important approaches.
+**The research incorporates two important approaches.**
 
 ## 1. 🔵 Synthetic Minority Oversampling Technique (SMOTE)
 
