@@ -968,7 +968,7 @@ flowchart TD
 | 🌳 Decision Tree | 54% | Comparatively stronger minority-class detection |
 | 🧠 MLP Neural Network | 54% | Comparatively stronger minority-class detection |
 
-*Values are approximate and based on the reported experimental summary. AdaBoost is included in the model comparison, but no separate accuracy figure is reported here.*
+**Values are approximate and based on the reported experimental summary. AdaBoost is included in the model comparison, but no separate accuracy figure is reported here.**
 
 ## 🔥 Random Forest Performance
 
