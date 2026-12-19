@@ -448,7 +448,7 @@ flowchart TD
 
 # 🤖 Machine Learning Algorithms
 
-This roadmap introduces different Machine Learning algorithms and their applications.
+**This roadmap introduces different Machine Learning algorithms and their applications.**
 
 ## 🎯 Supervised Learning
 
