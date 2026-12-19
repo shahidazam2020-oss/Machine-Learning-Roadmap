@@ -740,7 +740,7 @@ The research uses the Heart Attack Risk Prediction dataset obtained from Kaggle.
 
 # 🔬 Research Methodology
 
-The research follows a quantitative Machine Learning methodology integrating data preprocessing, feature selection, class balancing, model development, optimization, validation, and performance evaluation.
+**The research follows a quantitative Machine Learning methodology integrating data preprocessing, feature selection, class balancing, model development, optimization, validation, and performance evaluation.**
 
 ## 🧭 Complete Research Workflow
 
