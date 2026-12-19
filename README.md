@@ -659,7 +659,7 @@ flowchart TD
 
 **Research Domain:** Healthcare AI | Predictive Modeling | Machine Learning
 
-This research project demonstrates how the concepts covered in the Machine Learning roadmap can be applied to a healthcare prediction problem.
+**This research project demonstrates how the concepts covered in the Machine Learning roadmap can be applied to a healthcare prediction problem.**
 
 The research investigates a comparative Machine Learning framework for heart attack risk prediction using systematic data preprocessing, feature preparation, class imbalance handling, model optimization, and five-fold cross-validation.
 
