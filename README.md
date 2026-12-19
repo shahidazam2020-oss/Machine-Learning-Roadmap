@@ -955,7 +955,7 @@ flowchart TD
 
 # 🏆 Experimental Findings
 
-The research demonstrates that different algorithms perform differently depending on the evaluation criteria.
+**The research demonstrates that different algorithms perform differently depending on the evaluation criteria.**
 
 ## 📊 Overall Model Comparison
 
