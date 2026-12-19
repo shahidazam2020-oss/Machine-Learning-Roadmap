@@ -846,7 +846,7 @@ Class weighting assigns different importance to classes during model training to
 
 # 🤖 Seven Machine Learning Models
 
-The research compares seven supervised Machine Learning algorithms.
+**The research compares seven supervised Machine Learning algorithms.**
 
 | No. | Algorithm | Category |
 |---|---|---|
