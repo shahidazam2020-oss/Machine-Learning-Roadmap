@@ -825,7 +825,7 @@ flowchart TD
 | Class 0 | 2,511 | 4,499 |
 | Class 1 | 2,511 | 4,499 |
 
-*These values represent the reported experimental distribution. Consult the research notebook for the exact split and sampling configuration.*
+**These values represent the reported experimental distribution. Consult the research notebook for the exact split and sampling configuration.**
 
 ## 2. 🟣 Class Weighting
 
