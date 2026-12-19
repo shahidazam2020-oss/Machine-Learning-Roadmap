@@ -921,7 +921,7 @@ flowchart LR
 
 # 🔄 Five-Fold Cross-Validation
 
-Five-fold cross-validation is used to assess model performance across different subsets of training data.
+**Five-fold cross-validation is used to assess model performance across different subsets of training data.**
 
 ## Validation Structure
 
