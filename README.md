@@ -781,7 +781,7 @@ flowchart TD
 
 # 🧹 Data Preprocessing
 
-Data preprocessing is an essential stage in developing reliable Machine Learning models.
+**Data preprocessing is an essential stage in developing reliable Machine Learning models.**
 
 ## Preprocessing Components
 
