@@ -1121,7 +1121,7 @@ Machine-Learning-Roadmap/
 └── 📄 README.md
 ```
 
-*The featured Heart Attack Risk Prediction research project is maintained in its separate repository, linked above.*
+**The featured Heart Attack Risk Prediction research project is maintained in its separate repository, linked above.**
 
 ---
 
