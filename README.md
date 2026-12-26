@@ -878,7 +878,7 @@ flowchart TD
 
 **5. LightGBM**
 
-An efficient gradient-boosting framework designed for scalable tree-based learning.
+**An efficient gradient-boosting framework designed for scalable tree-based learning.**
 
 **6. AdaBoost**
 
