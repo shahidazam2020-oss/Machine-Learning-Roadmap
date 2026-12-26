@@ -874,7 +874,7 @@ flowchart TD
 
 **4. Gradient Boosting**
 
-A boosting approach that sequentially develops models to improve predictive performance.
+**A boosting approach that sequentially develops models to improve predictive performance.**
 
 **5. LightGBM**
 
