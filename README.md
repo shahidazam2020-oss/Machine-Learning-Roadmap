@@ -76,7 +76,7 @@
 
 Welcome to my **Machine Learning Roadmap**, a structured learning and practical implementation repository designed to explore Machine Learning concepts from fundamental to advanced levels.
 
-This repository combines theoretical understanding, Python programming, data analysis, algorithm implementation, model development, evaluation techniques, Neural Networks, and practical Machine Learning projects.
+**This repository combines theoretical understanding, Python programming, data analysis, algorithm implementation, model development, evaluation techniques, Neural Networks, and practical Machine Learning projects.**
 
 The learning journey progresses through weekly modules, gradually introducing the essential concepts required to understand and implement intelligent systems.
 
