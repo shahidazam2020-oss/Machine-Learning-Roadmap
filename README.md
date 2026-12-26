@@ -882,7 +882,7 @@ An efficient gradient-boosting framework designed for scalable tree-based learni
 
 **6. AdaBoost**
 
-An adaptive boosting algorithm that focuses on observations incorrectly classified by previous learners.
+**An adaptive boosting algorithm that focuses on observations incorrectly classified by previous learners.**
 
 **7. Multi-Layer Perceptron (MLP)**
 
