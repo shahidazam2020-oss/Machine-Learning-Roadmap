@@ -870,7 +870,7 @@ flowchart TD
 
 **3. Random Forest**
 
-An ensemble learning technique that combines multiple decision trees to improve prediction robustness.
+**An ensemble learning technique that combines multiple decision trees to improve prediction robustness.**
 
 **4. Gradient Boosting**
 
