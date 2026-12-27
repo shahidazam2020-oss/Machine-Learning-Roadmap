@@ -1191,7 +1191,7 @@ jupyter notebook
 
 ## 2. Select a Learning Module
 
-Navigate to the relevant weekly folder.
+**Navigate to the relevant weekly folder.**
 
 ## 3. Open the Required Notebook
 
