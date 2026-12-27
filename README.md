@@ -1203,7 +1203,7 @@ jupyter notebook
 
 ## 5. Explore Practical Projects
 
-Navigate to the Projects directory and explore the Customer Segmentation implementation.
+**Navigate to the Projects directory and explore the Customer Segmentation implementation.**
 
 ## 6. Explore Advanced Research
 
