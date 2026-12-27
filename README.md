@@ -1001,7 +1001,7 @@ flowchart TD
 
 # 🛠️ Technology Stack
 
-This repository combines Python programming, data science libraries, Machine Learning frameworks, and research tools.
+**This repository combines Python programming, data science libraries, Machine Learning frameworks, and research tools.**
 
 ## 🐍 Programming Language
 
