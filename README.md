@@ -1215,7 +1215,7 @@ jupyter notebook
 
 # 🎓 Learning Outcomes
 
-Through this learning journey, the following skills and concepts are explored.
+**Through this learning journey, the following skills and concepts are explored.**
 
 ## 🧠 Machine Learning Knowledge
 
