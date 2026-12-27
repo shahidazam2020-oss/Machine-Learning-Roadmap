@@ -1129,7 +1129,7 @@ Machine-Learning-Roadmap/
 
 # ⚙️ Installation and Setup
 
-Follow these instructions to explore the Machine Learning implementations.
+**Follow these instructions to explore the Machine Learning implementations.**
 
 ## 1. Clone Repository
 
