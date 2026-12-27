@@ -1500,7 +1500,7 @@ Third-party datasets, documents, and resources remain subject to their respectiv
 
 # ⭐ Support This Repository
 
-If you find this Machine Learning Roadmap useful for your learning, academic studies, or research activities, consider supporting the project.
+**If you find this Machine Learning Roadmap useful for your learning, academic studies, or research activities, consider supporting the project.**
 
 - ⭐ Star this repository.
 - 🍴 Fork and explore the learning materials.
