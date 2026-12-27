@@ -1303,7 +1303,7 @@ jupyter notebook
 
 **Machine Learning models must be evaluated carefully, particularly when applied to healthcare-related prediction problems.**
 
-The featured research has several limitations:
+**The featured research has several limitations:**
 
 | Limitation | Description |
 |---|---|
