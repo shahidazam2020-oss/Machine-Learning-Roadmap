@@ -1207,7 +1207,7 @@ jupyter notebook
 
 ## 6. Explore Advanced Research
 
-Visit the separate Heart Attack Risk Prediction repository to examine the research methodology, model comparison, preprocessing, and experimental findings.
+**Visit the separate Heart Attack Risk Prediction repository to examine the research methodology, model comparison, preprocessing, and experimental findings.**
 
 ---
 
