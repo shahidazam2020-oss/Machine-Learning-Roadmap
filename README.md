@@ -894,7 +894,7 @@ flowchart TD
 
 # ⚙️ Hyperparameter Optimization
 
-Hyperparameter optimization is incorporated to identify suitable configurations for Machine Learning algorithms.
+**Hyperparameter optimization is incorporated to identify suitable configurations for Machine Learning algorithms.**
 
 ## Optimization Workflow
 
