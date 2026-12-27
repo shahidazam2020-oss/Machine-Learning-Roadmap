@@ -972,7 +972,7 @@ flowchart TD
 
 ## 🔥 Random Forest Performance
 
-Reported approximate performance:
+**Reported approximate performance:**
 
 | Metric | Performance |
 |---|---:|
