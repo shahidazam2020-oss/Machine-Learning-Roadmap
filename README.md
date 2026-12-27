@@ -1195,7 +1195,7 @@ jupyter notebook
 
 ## 3. Open the Required Notebook
 
-Select the `.ipynb` file you want to explore.
+**Select the `.ipynb` file you want to explore.**
 
 ## 4. Execute Notebook Cells
 
