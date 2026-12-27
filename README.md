@@ -1199,7 +1199,7 @@ jupyter notebook
 
 ## 4. Execute Notebook Cells
 
-Run the notebook cells sequentially to understand the implementation.
+**Run the notebook cells sequentially to understand the implementation.**
 
 ## 5. Explore Practical Projects
 
