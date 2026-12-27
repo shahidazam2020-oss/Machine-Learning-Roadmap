@@ -1315,7 +1315,7 @@ jupyter notebook
 
 ## Research Implications
 
-These limitations highlight the need for:
+**These limitations highlight the need for:**
 
 - Independent healthcare datasets.
 - Improved feature engineering.
