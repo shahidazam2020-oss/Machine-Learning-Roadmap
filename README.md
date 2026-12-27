@@ -1071,7 +1071,7 @@ from lightgbm import LGBMClassifier
 
 # 📁 Repository Structure
 
-The repository is organized into weekly learning modules, supporting notebooks, assignments, and practical projects.
+**The repository is organized into weekly learning modules, supporting notebooks, assignments, and practical projects.**
 
 ```text
 Machine-Learning-Roadmap/
