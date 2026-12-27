@@ -1175,7 +1175,7 @@ python -m pip install --upgrade pip
 pip install numpy pandas matplotlib seaborn plotly scikit-learn imbalanced-learn lightgbm jupyter notebook
 ```
 
-*Note: Individual notebooks may require additional dependencies or datasets.*
+**Note: Individual notebooks may require additional dependencies or datasets.**
 
 ---
 
