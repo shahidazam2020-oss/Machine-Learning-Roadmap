@@ -1367,7 +1367,7 @@ flowchart LR
     F --> G["Advanced Research Projects"]
 ```
 
-*These are potential future directions, not claims of completed implementations.*
+**These are potential future directions, not claims of completed implementations.**
 
 ---
 
