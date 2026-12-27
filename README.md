@@ -1270,7 +1270,7 @@ jupyter notebook
 
 # 🔬 Research Contributions
 
-The featured Heart Attack Risk Prediction research demonstrates the application of several Machine Learning concepts introduced in this roadmap.
+**The featured Heart Attack Risk Prediction research demonstrates the application of several Machine Learning concepts introduced in this roadmap.**
 
 ## Main Research Contributions
 
