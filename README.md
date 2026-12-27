@@ -1324,7 +1324,7 @@ jupyter notebook
 - Model calibration.
 - Independent clinical validation.
 
-*The research is an academic Machine Learning experiment and should not be interpreted as a clinically validated diagnostic system.*
+**The research is an academic Machine Learning experiment and should not be interpreted as a clinically validated diagnostic system.**
 
 ---
 
