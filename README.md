@@ -987,7 +987,7 @@ Reported approximate performance:
 
 ## 📈 ROC-AUC Analysis
 
-The reported ROC-AUC values were relatively close to random classification.
+**The reported ROC-AUC values were relatively close to random classification.**
 
 This indicates that the models demonstrated limited class-separation capability on the evaluated dataset.
 
