@@ -1332,7 +1332,7 @@ jupyter notebook
 
 # 🔮 Future Learning and Research Directions
 
-Potential directions for extending the roadmap and its practical research applications include:
+**Potential directions for extending the roadmap and its practical research applications include:**
 
 ## 📚 Learning Enhancements
 
