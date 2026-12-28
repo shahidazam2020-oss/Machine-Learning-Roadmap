@@ -1447,7 +1447,7 @@ This repository represents my learning journey, practical implementations, and c
 
 **Contributions, suggestions, and constructive feedback are welcome.**
 
-This repository aims to support learning, practical implementation, and knowledge sharing in Machine Learning and Artificial Intelligence.
+**This repository aims to support learning, practical implementation, and knowledge sharing in Machine Learning and Artificial Intelligence.**
 
 ## How to Contribute
 
