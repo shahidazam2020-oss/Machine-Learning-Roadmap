@@ -1488,7 +1488,7 @@ git push origin feature/ml-improvement
 
 # 📜 License
 
-No formal license is currently specified for this repository.
+**No formal license is currently specified for this repository.**
 
 Please contact the repository owner for permission before redistributing or reusing the repository materials.
 
