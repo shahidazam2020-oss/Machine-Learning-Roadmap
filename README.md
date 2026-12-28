@@ -1492,7 +1492,7 @@ git push origin feature/ml-improvement
 
 **Please contact the repository owner for permission before redistributing or reusing the repository materials.**
 
-Third-party datasets, documents, and resources remain subject to their respective terms and licenses.
+**Third-party datasets, documents, and resources remain subject to their respective terms and licenses.**
 
 ---
 
