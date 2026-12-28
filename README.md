@@ -1490,7 +1490,7 @@ git push origin feature/ml-improvement
 
 **No formal license is currently specified for this repository.**
 
-Please contact the repository owner for permission before redistributing or reusing the repository materials.
+**Please contact the repository owner for permission before redistributing or reusing the repository materials.**
 
 Third-party datasets, documents, and resources remain subject to their respective terms and licenses.
 
