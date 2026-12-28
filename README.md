@@ -1509,7 +1509,7 @@ Third-party datasets, documents, and resources remain subject to their respectiv
 - 🤝 Contribute to development.
 - 🔗 Share the repository with your academic and professional network.
 
-Your support and contributions are appreciated!
+**Your support and contributions are appreciated!**
 
 ---
 
